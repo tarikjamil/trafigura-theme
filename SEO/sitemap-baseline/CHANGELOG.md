@@ -1,5 +1,18 @@
 # Sitemap changelog
 
+## 2026-12-04 — November close (baseline updated)
+
+**Tracked sitemaps:** page 9 · areas 3 · news **71** · partners **43** · **total 126** (was 123 on 2 Nov).
+
+### Added
+- `/news/puma-energy-fund-safer-roads-in-malawi-and-mozambique/` (9 Nov)
+- `/news/catching-the-giant-fish-underpinning-resilience-in-the-amazon/` (13 Nov)
+- `/news/west-africa-preserving-the-voices-that-keep-history-alive/` (20 Nov)
+
+No removals. Only additions vs the 2 Nov baseline, so `all-urls.csv`, the per-type CSVs and `summary.json` were refreshed to the live 126 URLs. Full notes: `diffs/2026-11.md`.
+
+---
+
 ## 2026-11-02 — October close (baseline updated)
 
 **Tracked sitemaps:** page 9 · areas 3 · news **68** · partners **43** · **total 123** (was 119 on 2 Oct, 114 in the 2 Sep baseline).

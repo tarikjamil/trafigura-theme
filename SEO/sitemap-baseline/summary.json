@@ -1,11 +1,11 @@
 {
-  "baseline_date": "2026-11-02",
+  "baseline_date": "2026-12-04",
   "source": "https://trafigurafoundation.org/sitemap_index.xml",
   "counts": {
     "page": 9,
     "area-of-work": 3,
-    "news": 68,
-    "partner-stories": 43
-  },
-  "total": 123
+    "news": 71,
+    "partner-stories": 43,
+    "total": 126
+  }
 }

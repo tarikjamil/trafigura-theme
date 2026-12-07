@@ -1,0 +1,83 @@
+LINKS:
+https://www.perplexity.ai/
+https://www.perplexity.ai/automations
+https://www.perplexity.ai/artifacts
+https://www.perplexity.ai/plugins
+https://www.perplexity.ai/projects
+https://www.perplexity.ai/library
+https://www.perplexity.ai/session/43721c73-ab8c-4716-ae62-0f6ce8a53ca8
+https://www.perplexity.ai/session/a1fa264e-1862-489c-9074-a12c5bd7c04f
+https://www.perplexity.ai/session/5ec95e5d-af0a-4d3b-9522-1aba6ea0548e
+https://www.perplexity.ai/session/1ab403f6-8fc9-441c-bf57-f3fc860a11ac
+https://www.perplexity.ai/session/eb79622e-c5a6-4308-a586-3566ac483cd7
+https://www.perplexity.ai/session/79e651ad-33d7-49a7-ad2f-c73640340d27
+https://www.perplexity.ai/session/65c4923c-8e5c-4b01-9efb-670a4078248f
+https://www.unocha.org/anticipatory-action
+https://www.disasterprotection.org/blogs/paying-for-anticipatory-action-in-the-worst-disaster-years
+https://www.ifrc.org/sites/default/files/2022-02/220203_IFRC_Anticipatory%20Action_Brochure_final.pdf
+
+====
+Answer
+Links
+Images
+Share
+Download desktop app
+10:24 AM
+
+What is anticipatory action and who funds it?
+
+Finished
+
+Anticipatory action means acting before a forecast hazard hits, such as a flood, drought or storm. The aim is to prevent or reduce humanitarian impacts before they fully unfold. It is funded mainly through the UN's Central Emergency Response Fund (CERF), plus other pooled funds, bilateral donors and agency-specific mechanisms.
+unocha
+
+What it is
+
+Anticipatory action is a set of pre-planned interventions carried out before a foreseeable crisis. Pre-defined triggers, such as a forecast threshold, guide the interventions. Pre-allocated funds pay for them, and they are designed to be "no-regret" and "do no harm". Forecasts trigger the release of money that was traditionally available only after a disaster. That money pays for agreed actions, like cash transfers, before the hazard strikes. The traditional approach is slower because agencies must assess needs, draw up plans and then find funds.
+anticipation-hub
++2
+
+Who funds it
+
+CERF (UN OCHA): This is a leading global funding tool for anticipatory action. It has supported pilot initiatives since 2020 and guarantees funds are released once a trigger is activated. One analysis estimates roughly half of anticipatory action funding comes from CERF.
+cerf.un
++2
+
+Insurance cover for CERF: The premiums for CERF's initial insurance cover are paid by the Global Shield Financing Facility, the UK and Sweden. They come mostly from climate, development and disaster risk finance budgets.
+disasterprotection
+
+OCHA-managed pooled funds: These are supported by donors. OCHA also coordinates a collective approach that pools resources from multiple donors, international financial institutions and other anticipatory action funds.
+unocha
+
+IFRC: It runs the Forecast-based Action by the DREF, launched in 2018 and expanded under its 2020–2025 DREF strategy. Some national societies also use social protection systems or innovative financing.
+ifrc
+
+Individual UN agencies and donors: UNICEF draws on CERF, the European Commission (including ECHO), the US, the UK, Education Cannot Wait and its own thematic funding. IOM has an early action mechanism funded by the UK's FCDO, USAID's Bureau for Humanitarian Assistance and internal resources.
+iom
++1
+
+Funding gap
+
+Advocates say decision-makers still need a larger and more diverse evidence base to persuade governments, donors and the private sector to increase funding. In heavy disaster years, such as one with a strong El Niño, demand can exceed available funds.
+anticipation-hub
++1
+
+10 sources
+Compare UN CERF, OCHA pooled funds, IFRC DREF, and donor financing for anticipatory action — pre-arranged triggers and funding mechanisms
+Computer
+Track global anticipatory action funding across OCHA, UNICEF, and IOM — active country frameworks, donor contributions, and pre-arranged financing models
+Computer
+How do pre-agreed triggers actually work
+Show me an example of anticipatory action in practice
+What are the main challenges facing anticipatory action
+Sources
+10
+⠏
+
+
+
+
+Ask a follow-up
+Search
+Computer
+Model

@@ -1,0 +1,127 @@
+LINKS:
+https://claude.ai/new
+https://claude.ai/projects
+https://claude.ai/artifacts
+https://claude.ai/upgrade?feature=code&returnTo=%2Fcode
+https://claude.ai/plugins
+https://claude.ai/chat/876a66b5-9482-4089-8372-b0aca086961f
+https://claude.ai/chat/1367d933-8754-4428-829f-15a163eac2b5
+https://claude.ai/chat/76d65273-5092-47d7-b4d9-589e3b397ac5
+https://claude.ai/chats
+https://claude.ai/downloads
+https://claude.ai/upgrade?from=header_pill_plans
+https://cerf.un.org/sites/default/files/resources/CERF_Atforefront_AA.pdf
+https://startnetwork.org/whats-new/resources/start-ready-risk-pool-4-summary-report
+https://support.claude.com/articles/8525154
+
+====
+
+Navigation
+Claude
+
+New
+⇧
+Shift
+⌘
+Command
+O
+
+Search
+⇧
+Shift
+⌘
+Command
+K
+
+Projects
+
+Artifacts
+
+Code
+Upgrade
+
+Plugins
+Chats and tasks
+
+
+Anticipatory action funding
+
+Trafigura Foundation overview
+
+Greeting exchange
+
+View all
+T
+Tarik
+Free
+
+
+Claude
+Anticipatory action funding
+Anticipatory action funding
+
+Free plan
+Upgrade
+
+
+Share
+
+
+Use the up and down arrow keys to move between messages.
+
+You said: What is anticipatory action and who funds it?
+
+What is anticipatory action and who funds it?
+
+just now
+
+
+
+Claude responded: What it is
+Thinking
+Searched the web
+
+Searched the web
+
+What it is
+
+Anticipatory action means releasing humanitarian aid, such as cash, livestock vaccines, or evacuation support, before a predicted hazard hits, rather than waiting for the disaster. It works from forecasts or risk analysis. In the most structured form, a pre-agreed trigger (for example, a flood forecast reaching a set threshold) automatically unlocks pre-arranged money and a pre-agreed plan. It covers floods, droughts, storms, heatwaves, and disease outbreaks such as cholera. Some actors, like the Start Fund, also use it in conflict settings. Those actors use qualitative alerts rather than strict triggers. The idea is that acting early is faster, cheaper, and protects more livelihoods than responding afterward.
+
+Who funds it
+
+Governments (bilateral donors) are the main source. Germany stands out. In one reporting group, it supplied a large share of both “build” funding (developing systems and frameworks) and “fuel” funding (paying for the actions themselves). Germany is also the largest government contributor to Start Network. The Netherlands and Ireland are other notable backers.
+The UN’s Central Emergency Response Fund (CERF) is the largest single contributor to anticipatory action frameworks. It supplied about 50 per cent of all pre-arranged funding for anticipatory action in 2024. As of November 2025, it had $124.7 million pre-committed for these frameworks. It also has a Climate Action Account that donors can give to. 
+un
+
+un
+
+Pooled funds and NGO networks include Start Network (its Start Fund and Start Ready pool). Start Ready’s latest risk pool received £11.9 million from 15 donors. The Welthungerhilfe Anticipatory Action Facility is another example. These are fed by government donors and sometimes foundations. 
+startnetwork
+
+Risk-financing mechanisms such as ARC Replica also pay out for anticipatory action.
+UN agencies and the Red Cross movement (WFP, FAO, IFRC) are mostly implementers. They also manage their own funding streams.
+Foundations and private philanthropy play a smaller role.
+
+Current picture
+
+Overall humanitarian funding fell sharply in 2025, driven largely by US cuts. A preliminary October 2026 analysis from the Anticipation Hub found that pre-arranged anticipatory action financing nonetheless kept growing. The reasons given were that the US had not been a major anticipatory action funder, and that donors who do fund it kept their commitments. The same analysis warns that funding is concentrated among a few donors, especially Germany. It argues that a broader donor base is needed. Historically, anticipatory action has been a very small share of total humanitarian funding. A 2021 estimate put it at under 1%.
+
+Those figures are preliminary, and the final dataset is expected in May 2027.
+
+
+
+
+
+
+just now
+
+
+
+
+
+
+
+Claude is AI and can make mistakes. Please double-check cited sources.
+Sonnet 5.5
+ Medium
+Claude finished the response
