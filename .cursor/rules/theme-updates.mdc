@@ -14,6 +14,16 @@ Whenever you change theme behavior that must survive an Udesly/Webflow re-export
 
 Do this in the **same change** as the fix, not later. Include: what to re-apply, which files, and a quick verify step when useful.
 
+## Theme Version header (patch bump every edit)
+
+Live theme header is in root `style.css` (`Version: x.y.z`).
+
+- **Current:** `5.2.2`
+- On **every** theme code change that ships to the site (PHP/templates/`functions.php`/`inc/`/`code/`/CSS/JS/assets wired into the theme — not SEO-only docs/reports), bump the **patch** by `0.0.1` in the **same change**:
+  - `5.2.2` → `5.2.3` → `5.2.4` …
+- Do **not** bump for docs-only / report-only / `.cursor` checklist-only edits.
+- This is separate from CSS/JS cache-bust `ver=` query strings on enqueued assets (still bump those when CSS/JS files change).
+
 ## Source versions
 
 - New theme drops go in `themes/` (e.g. `themes/trafigura-vX/`).

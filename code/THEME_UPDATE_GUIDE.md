@@ -4,6 +4,8 @@ This guide documents all the standard updates that need to be applied when uploa
 
 **Maintenance rule:** Whenever we ship a theme customization that must be re-applied after an Udesly/Webflow theme drop, add it here **in the same PR/change** (new section + checklist item + verify command when useful). Also update `.cursor/rules/theme-updates.mdc`.
 
+**Theme Version (root `style.css`):** live header is `Version: 5.2.2`. On every theme code change that ships to the site, bump the **patch** by one (`5.2.2` → `5.2.3` → `5.2.4` …) in the same change. Skip the bump for docs/reports/checklist-only edits. Asset cache-bust `ver=` query strings stay separate (still bump those when CSS/JS files change).
+
 ## 1. Related Partners Script Updates
 
 ### Files to update:
